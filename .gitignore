@@ -1,6 +1,18 @@
 # PDF files
 *.pdf
 
+# Video files
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.mpeg
+*.mpg
+
 # Python
 __pycache__/
 *.py[cod]
